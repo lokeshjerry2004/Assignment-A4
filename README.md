@@ -8,7 +8,7 @@ This is the Easy Section Assignment of Assignment-A3 from Sheryians Coding Schoo
 
 #Medium
 This is the Medium Section Assignment of Assignment-A3 from Sheryians Coding School Cohort3.0
-<img width="554" height="554" alt="center-girl-img" src="https://github.com/user-attachments/assets/5f257665-6eca-404f-9810-9882cd822713" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/2a31948f-ed21-4447-b652-8f4ed13d4b27" />
 
 
 #Hard
